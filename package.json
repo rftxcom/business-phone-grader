@@ -1,0 +1,26 @@
+{
+  "name": "business-phone-grader",
+  "version": "1.0.0",
+  "description": "Grade your business phone setup and calculate lost revenue from missed calls",
+  "main": "src/index.js",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "keywords": [
+    "phone",
+    "business",
+    "grader",
+    "ai",
+    "receptionist",
+    "cloudflare",
+    "workers"
+  ],
+  "author": "RFT Media <help@rftmedia.com>",
+  "license": "MIT",
+  "homepage": "https://rftmedia.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rftxcom/business-phone-grader"
+  }
+}
